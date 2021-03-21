@@ -10,6 +10,13 @@
 ## Cast of characters
 
 ## Style
+Chronologue has a capital C.
+
+British English spelling: Chronologue not Chronolog.
+
+Only use the definite article (The) when referring to the project: The Chronologue project. 
+
+Chronologue is singular: Chronologue helps you.
 
 
 ## Resources for world building
