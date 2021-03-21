@@ -1,7 +1,7 @@
 # Kick off meeting 21 March 2021
 Attendees: Alyssa, Erin, Felicity
-* We talked about the reasons why having an example project is good and what we want to be able to do with it. <link>
-* We talked about the idea of Chronologue and whether it will fit our needs. We decided that it will. <link>
+* We talked about the reasons why having an example project is good and what we want to be able to do with it. See [[About Chronologue|About Chronologue]]
+* We talked about the idea of Chronologue and whether it will fit our needs. We decided that it will. See [[About Chronologue|About Chronologue]]
 * Logistics: 
   * We're going to keep our core working group small to start with. 
   * We'll create something that show the shape and intention, then we can open it up to invite contribution from others. 
