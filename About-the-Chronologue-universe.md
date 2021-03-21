@@ -45,4 +45,4 @@ From [How to build a world](https://www.publicbooks.org/how-to-build-a-world/):
 * https://blog.reedsy.com/worldbuilding-guide/ Comes with free 20-page worldbuilding guide! Also some good tips.
 * https://www.writermag.com/improve-your-writing/fiction/world-building/ Haven't read this one.
 * https://self-publishingschool.com/worldbuilding/ Some tips here science and tech, AI and time travel.
-* Heaps more not included here because we're using Earth rather than creating a new world. 
+Heaps more not included here because we're using Earth rather than creating a new world. 
