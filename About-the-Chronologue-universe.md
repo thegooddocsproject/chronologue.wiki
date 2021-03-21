@@ -23,6 +23,7 @@ See [requirements.md](https://github.com/thegooddocsproject/chronologue/blob/mas
 * Maria Thigpen, first maintainer of the node.
 
 We need to create sock puppets to emulate issues, questions, community conflict.
+
 Let's add a villain or two!!
 
 Questions of identity: use of your own real name onstage; or Nom de Plume / avatar in the Chronologue world?
