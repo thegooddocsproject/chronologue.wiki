@@ -40,10 +40,9 @@ From [How to build a world](https://www.publicbooks.org/how-to-build-a-world/):
 > * An _instrument _gauges and creates worlds.
 > * A _measurement _tests one’s senses of the world even as it maintains a veil of objectivity.
 
-* https://www.writersdigest.com/write-better-fiction/world-building-tips
 * https://www.well-storied.com/blog/an-introduction-to-world-building  Some nice tips on technology here
 * https://www.worldanvil.com/ For when we get rich and complex.
-* https://blog.reedsy.com/worldbuilding-guide/ Comes with free 20-page worldbuilding guide!
+* https://blog.reedsy.com/worldbuilding-guide/ Comes with free 20-page worldbuilding guide! Also some good tips.
 * https://www.writermag.com/improve-your-writing/fiction/world-building/ Haven't read this one.
 * https://self-publishingschool.com/worldbuilding/ Some tips here science and tech, AI and time travel.
 * Heaps more not included here because we're using Earth rather than creating a new world. 
