@@ -1,5 +1,8 @@
 > If you wish to make an apple pie from scratch, you must first [invent the universe](https://www.youtube.com/watch?v=7s664NsLeFM) — Carl Sagan
 
+The Chronologue universe is Earth in the future. Thus we have Earth's physics, geography, history and culture. Technology and cosmology, on the other hand, are up for grabs.
+
+
 ## List of tech
 
 
@@ -30,3 +33,17 @@ Questions of identity: use of your own real name onstage; or Nom de Plume / avat
 
 
 ## Resources for world building
+
+From [How to build a world](https://www.publicbooks.org/how-to-build-a-world/):
+> Together, Hergenrader, Gabrys, and Lugli offer a trio of devices to aid our navigation of world building:
+> * A _framework_ provides some common ground from which to assess one’s predilections.
+> * An _instrument _gauges and creates worlds.
+> * A _measurement _tests one’s senses of the world even as it maintains a veil of objectivity.
+
+* https://www.writersdigest.com/write-better-fiction/world-building-tips
+* https://www.well-storied.com/blog/an-introduction-to-world-building  Some nice tips on technology here
+* https://www.worldanvil.com/ For when we get rich and complex.
+* https://blog.reedsy.com/worldbuilding-guide/ Comes with free 20-page worldbuilding guide!
+* https://www.writermag.com/improve-your-writing/fiction/world-building/ Haven't read this one.
+* https://self-publishingschool.com/worldbuilding/ Some tips here science and tech, AI and time travel.
+* Heaps more not included here because we're using Earth rather than creating a new world. 
