@@ -28,3 +28,14 @@ It's an API.
 **Desktop or mobile app** We can document interacting with a UI.
 
 **Integration** If you're using x-platform, what are the integration points? Tardis3000, using it as an onboard system. 
+
+## Style
+
+Chronologue is always capitalized.
+
+Preferred Term  | Avoid These Terms  |  Explanation
+--------------- | -----------------  |  -----------
+Chronologue     | Chronolog          |  British English spelling
+Chronologue      | The Chronologue    |  Only use the definite article (The) when referring to the project itself.
+The Chronologue project...|  | Only use the definite article (The) when referring to the project itself. 
+Chronologue helps you... |  | Chronologue is singular
