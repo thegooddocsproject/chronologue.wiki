@@ -2,6 +2,10 @@
 
 The Chronologue universe is Earth in the future. Thus we have Earth's physics, geography, history and culture. Technology and cosmology, on the other hand, are up for grabs.
 
+Time travel is normal. 
+The major calendrical systems are adequate for most temporally-sequential use cases.
+
+Chronologue is used when you want to traverse timestreams. Chronologue tools and libraries help users convert between, among, and across traditional calendrical systems.
 
 ## List of tech
 
