@@ -1,6 +1,6 @@
 ## Why have an example project? 
 * We can provide a good contextual example for use in TGD templates.
-* We have another layer of testing and create a feedback mechanism for improving teh quality of TGD templates.
+* We have another layer of testing and create a feedback mechanism for improving the quality of TGD templates.
 * We don't offend real projects for not being picked as our example project.
 * We can give examples of what not to do without hurting anyone's feelings.
 * We create and maintain the content - so it doesn't become dated, is still best practice, and it's not associated with murderers.
