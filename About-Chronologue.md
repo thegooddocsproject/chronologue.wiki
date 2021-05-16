@@ -13,11 +13,11 @@
 * It's complex enough (has the breadth to scale) to be able to give us the scope to create the many documents we're going to need to create.
 
 ## Things we know about Chronologue
+It's an API. It is a calendar translation utility for time travelers.
 It's hand-wavey science. Like Unobtanium. It's a [MacGuffin](https://en.wikipedia.org/wiki/MacGuffin).
-It is a calendar translation utility for time travelers. It's code but compiling the code takes forever. Like machine learning models: you can make them but you don't if you're an ordinary person. Nobody has their own. 
-It's an API.
+It's code, but compiling the code takes forever. Like machine learning models: you can make them but you don't if you're an ordinary person. Nobody has their own. 
 
-**API** Our API interfaces with the node. Nobody has their own. It's extensible, so you can add plugins. Tools that might be useful for writing a fake API: [Stoplight](https://stoplight.io/), [mockAPI](https://www.mockapi.io/)
+**API** Our API interfaces with the node. Nobody has their own. It's extensible, so you can add plugins. 
 
 **SDK** Ours is the lowest level call that interacts with the Thigpen node, then there are SDK's on top of that so you can  have different libraries. For example, if you're using JavaScript - use this module. If you're building a stopwatch with dials etc, then use the IoTime module.
 
