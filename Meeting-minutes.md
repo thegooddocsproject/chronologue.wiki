@@ -1,6 +1,6 @@
-We're moving our meeting minutes to this [Google doc](https://docs.google.com/document/d/1Pr8ncPr2qAnwE4umr4lFVRiUhBGM1n8wESKgrz2YEoo/edit?usp=sharing)!
+>We're moving our meeting minutes to this [Google doc](https://docs.google.com/document/d/1Pr8ncPr2qAnwE4umr4lFVRiUhBGM1n8wESKgrz2YEoo/edit?usp=sharing)!
 
-# Kick off meeting 21 March 2021
+## Kick off meeting 21 March 2021
 Attendees: Alyssa, Erin, Felicity
 * We talked about the reasons why having an example project is good and what we want to be able to do with it. See [[About Chronologue|About Chronologue]]
 * We talked about the idea of Chronologue and whether it will fit our needs. We decided that it will. See [[About Chronologue|About Chronologue]]
