@@ -31,7 +31,7 @@ The time-travel telescope is an upgraded, more complex telescope that lets you *
 
 Because spacetime can be formed, the time-travel telescope can create a path between different points in spacetime, also known as a wormhole. A wormhole connects different places in space, different points in time, or both, and is often visualized as a tunnel.
 
-<img src="https://physics.aps.org/assets/3dbae5fd-a0e8-4b78-81be-b10bb92fe6f2/e40_2_medium.png" alt="Source: American Physical Society" width="700">
+<img src="https://physics.aps.org/assets/3dbae5fd-a0e8-4b78-81be-b10bb92fe6f2/e40_2_medium.png" alt="Source: American Physical Society" height="400">
 
 >Note: Everything starting from here is pure fiction.
 
