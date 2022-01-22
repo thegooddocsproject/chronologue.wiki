@@ -35,7 +35,7 @@ Because spacetime can be formed, the time-travel telescope can create a path bet
 
 >Note: Everything starting from here is pure fiction.
 
-Since it takes a tremendous amount of energy to create a wormhole, there is only one time-travel telescope in the world, governed by the Chronologue project. If you want access to the time-travel telescope and run your program on it, you need to fill out a request for time-travel (RTT). The Chronologue project reviews RTTs to ensure that the time-travel telescope is used in a way that benefits humanity in the best way possible, such as:
+Since it takes a tremendous amount of energy to create a [wormhole](https://en.wikipedia.org/wiki/Wormhole), there is only one time-travel telescope in the world, governed by the Chronologue project. If you want access to the time-travel telescope and run your program on it, you need to fill out a request for time-travel (RTT). The Chronologue project reviews RTTs to ensure that the time-travel telescope is used in a way that benefits humanity in the best way possible, such as:
 * Academic research
 * Educational purposes
 * Time tourism
