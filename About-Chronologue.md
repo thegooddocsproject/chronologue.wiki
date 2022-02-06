@@ -1,79 +1,27 @@
-## The idea of Chronologue as our example project
-* Feels technical but isn't technical
-* It's so redonkulous that it wouldn't already exist
-* It's cool and fun and might go viral and we can potentially nerd-snipe people into actually trying to create it. Imagine if we got a celebrity contributor!?
-* It's simple enough that people don't need to be familiar with any existing time travel lore BUT we can reference fandoms if we want.
-* It's complex enough (has the breadth to scale) to be able to give us the scope to create the many documents we're going to need to create.
+## The idea of Chronologue as an example project
+
+* Chronologue is a time-traveling telescope that can record past and future events. The focus is astronomy, since this is based on science and will not attract too many conspiracy theorists (maybe except for flat-earthers).
+* It's fictional - the actual "time-traveling telescope" will never exist.
+* Users can look at the recordings on the Chronologue website. 
+* It's simple enough that people don't need to be familiar with any existing time travel lore. To an outsider who has no idea about all this, the website looks like a digital museum.
+* It's complex enough (has the breadth to scale) that we can demonstrate several document types and templates.
 
 ## Things we know about Chronologue
-It's an API. It is a calendar translation utility for time travelers.
-It's hand-wavey science. Like Unobtanium. It's a [MacGuffin](https://en.wikipedia.org/wiki/MacGuffin).
-It's code, but compiling the code takes forever. Like machine learning models: you can make them but you don't if you're an ordinary person. Nobody has their own. 
 
-**API** Our API interfaces with the node. Nobody has their own. It's extensible, so you can add plugins. 
+Chronologue consists of three parts: 
 
-**SDK** Ours is the lowest level call that interacts with the Thigpen node, then there are SDK's on top of that so you can  have different libraries. For example, if you're using JavaScript - use this module. If you're building a stopwatch with dials etc, then use the IoTime module.
+* The time-travel telescope
+* An API
+* A website
 
-**Config files** If you want to add a new calendar to the list of calendars, that's a spec like a JSON or YAML document so we need to document that configuration.  
+### Time travel telescope [Fiction!]
 
-**SaaS** Where you sign up and it runs the API bit for you. We can document instructions to how to sign up for an account, etc.
+No one can own the time-travel telescope for themselves, because of the complex and energy-consuming technology (see more about [technology of Chronologue](https://github.com/thegooddocsproject/chronologue/wiki/Technology-of-the-Chronologue-telescope-explained)). Therefore, if you want to record an event that isn't on the website yet, you must submit a request for time-travel (RTT).
 
-**Desktop or mobile app** We can document interacting with a UI.
 
-**Integration** If you're using x-platform, what are the integration points? Tardis3000, using it as an onboard system. 
+### API
+WIP -- @finneon
 
-## Style
+### Website
 
-Chronologue is always capitalized.
-
-Preferred Term  | Avoid These Terms  |  Explanation
---------------- | -----------------  |  -----------
-Chronologue     | Chronolog          |  British English spelling
-Chronologue      | The Chronologue    |  Only use the definite article (The) when referring to the project itself.
-The Chronologue project...|  | Only use the definite article (The) when referring to the project itself. 
-Chronologue helps you... |  | Chronologue is singular
-
-## Sample list of docs we want to create for Chronologue
-* Reference
-  * api-reference
-  * Glossary
-  * FAQ
-* Manual
-  * User guide
-  * Installation guide
-  * Developers' guide
-  * Administrators’ guide
-  * Defining personas guide
-* Task
-  * Tutorial
-  * How-to
-  * API-quickstart
-* Concept
-  * Business overview (About page, Landing page)
-  * Technical overview
-  * Case Study
-  * White paper
-  * Explanation
-* Community
-  * Community guidelines
-  * README
-  * Contributors' guide
-  * Code of Conduct
-  * Project Governance
-  * License
-* Style guides
-  * Code/Developer style guide
-  * Documentation style guide
-* Release notes
-* Logging
-* Pull request template
-* Issue reporting template
-* Comments (structured comments you can grok and grep)
-* Error messages
-* Planning
-  * Information Architecture
-  * Documentation Plan
-* Requirements
-  * User Stories
-  * Engineering Requirements
-* Tests
+The website is the place where you can retrieve events. If the Chronologue has recorded footage of the event, you will be able to view it. Otherwise, you can submit a request for time-travel (RTT). 
