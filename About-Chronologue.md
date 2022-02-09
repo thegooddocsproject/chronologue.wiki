@@ -21,6 +21,7 @@ No one can own the time-travel telescope for themselves, because of the complex 
 
 ### API
 WIP -- @finneon
+The Chronologue API is a simple database that includes events of astronomical events around the world, ranging from the past to distant future. 
 
 ### Website
 
