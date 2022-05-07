@@ -13,4 +13,4 @@
 
 ## Documentation
 
-* OpenAPI vs custom written API and how documentation looks like. 
+* Blogpost about OpenAPI vs custom written API (ours) and what documentation looks like. 
